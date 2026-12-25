@@ -1,0 +1,4 @@
+interface:
+  display_name: "CSV Data Reconciliation & Audit"
+  short_description: "Audit exact CSV rows, schema and lookup joins"
+  default_prompt: "Use $csv-data-reconciliation-audit to check the exported CSV against its original and lookup."

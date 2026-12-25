@@ -1,0 +1,6 @@
+{
+  "before": "before.csv",
+  "after": "after.csv",
+  "key": "id",
+  "lookup": "lookup.csv"
+}
